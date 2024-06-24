@@ -15,4 +15,5 @@
 > * **Encryption:** Encrypting data both in transit and at rest ensures that unauthorized individuals cannot read it even if they gain access.
 
 > * **Access Controls:** Implementing strict access controls and multi-factor authentication restricts access to authorized personnel only.
+
 > * **Compartmentalization:** Sensitive information is divided into compartments, so individuals can only access the information necessary for their roles.
