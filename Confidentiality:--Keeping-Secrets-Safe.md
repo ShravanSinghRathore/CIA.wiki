@@ -1,0 +1,2 @@
+[Confidentiality:](https://github.com/ShravanSinghRathore/CIA/wiki/_new#:~:text=Confidentiality%20stems%20from%20the%20word,that%20needs%20to%20be%20protected.) Keeping Secrets Safe
+ensures that sensitive information is accessible only to those authorized to access it. This principle is essential for preventing unauthorized disclosure of information.
