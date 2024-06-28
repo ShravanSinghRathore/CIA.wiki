@@ -1,6 +1,6 @@
 # **From Aadhaar to Satyam: Real-World Applications of the CIA Triad in Information Security** 
 
-In the realm of information security, the CIA triad—Confidentiality, Integrity, and Availability—forms the bedrock of safeguarding data. These principles are not only vital for global intelligence agencies like the Central Intelligence Agency (CIA) but also organizations and individuals worldwide. By examining real-life examples and incidents, we can better understand how these principles are applied and why they are crucial for data protection.
+In information security, the CIA triad — [Confidentiality,](https://github.com/ShravanSinghRathore/CIA/wiki/Confidentiality:--Keeping-Secrets-Safe) [Integrity,](https://github.com/ShravanSinghRathore/CIA/wiki/Integrity:-Ensuring-Data-Accuracy-and-Trustworthiness) and [Availability](https://github.com/ShravanSinghRathore/CIA/wiki/Availability:-Reliable-Access-to-Information) forms the bedrock of safeguarding data. These principles are vital for global intelligence agencies like the Central Intelligence Agency (CIA) and organizations and individuals worldwide. By examining real-life examples and incidents, we can better understand how these principles are applied and why they are crucial for data protection.
 
  
 
