@@ -1,6 +1,6 @@
 # **From Aadhaar to Satyam: Real-World Applications of the CIA Triad in Information Security** 
 
-> The CIA triad — [Confidentiality,](https://github.com/ShravanSinghRathore/CIA/wiki/1.-Confidentiality:--Keeping-Secrets-Safe) [Integrity,](https://github.com/ShravanSinghRathore/CIA/wiki/2.-Integrity:-Ensuring-Data-Accuracy-and-Trustworthiness) and [Availability](https://github.com/ShravanSinghRathore/CIA/wiki/Availability:-Reliable-Access-to-Information) forms the bedrock of safeguarding data. These principles are vital for global intelligence agencies like the Central Intelligence Agency (CIA) and organizations and individuals worldwide. By examining real-life examples and incidents, we can better understand how these principles are applied and why they are crucial for data protection.
+> The CIA triad — [Confidentiality,](https://github.com/ShravanSinghRathore/CIA/wiki/1.-Confidentiality:--Keeping-Secrets-Safe) [Integrity,](https://github.com/ShravanSinghRathore/CIA/wiki/2.-Integrity:-Ensuring-Data-Accuracy-and-Trustworthiness) and [Availability](https://github.com/ShravanSinghRathore/CIA/wiki/3.-Availability:-Reliable-Access-to-Information) forms the bedrock of safeguarding data. These principles are vital for global intelligence agencies like the Central Intelligence Agency (CIA) and organizations and individuals worldwide. By examining real-life examples and incidents, we can better understand how these principles are applied and why they are crucial for data protection.
 
  
 
@@ -16,6 +16,6 @@
 
 > ### 2. [**Integrity**](https://github.com/ShravanSinghRathore/CIA/wiki/2.-Integrity:-Ensuring-Data-Accuracy-and-Trustworthiness) 
 
-> ### 3. [**Availability**](https://github.com/ShravanSinghRathore/CIA/wiki/Availability:-Reliable-Access-to-Information)
+> ### 3. [**Availability**](https://github.com/ShravanSinghRathore/CIA/wiki/3.-Availability:-Reliable-Access-to-Information)
 
 > ###    [**A Riveting Story: The Satyam Scandal(2009)**](https://github.com/ShravanSinghRathore/CIA/wiki/A-Riveting-Story:-The-Satyam-Scandal-2009)
