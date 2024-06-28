@@ -5,7 +5,7 @@ In information security, the CIA triad — [Confidentiality,](https://github.com
  
 
 ***
-![image](https://github.com/ShravanSinghRathore/CIA/assets/161594463/3f348d6d-fae3-45ca-9b48-751ffeaa2015)
+[![image](https://github.com/ShravanSinghRathore/CIA/assets/161594463/3f348d6d-fae3-45ca-9b48-751ffeaa2015)](https://www.linkedin.com/in/shrrra1/)
 
 
 ***
