@@ -1,6 +1,6 @@
-## **[ Integrity: ](https://zenovel.com/ensuring-data-integrity-best-practices-and-considerations/)** 
+## **[ Availability: ](https://www.sailpoint.com/identity-library/cia-triad/)** 
 
-> Ensuring Data Accuracy and Trustworthiness Integrity involves maintaining the accuracy and reliability of data. Ensuring that data is not altered, tampered with, or corrupted is critical for decision-making processes.
+> Availability ensures that information and resources are accessible to authorized users whenever needed. This principle is crucial for maintaining business operations and services.
 
 ![image](https://github.com/ShravanSinghRathore/CIA/assets/161594463/a2193374-3740-4ff7-8833-76db3c79bdb9)
 
