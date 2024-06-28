@@ -12,8 +12,8 @@
 
 ## To know more in detail: 
 
-> ### 1. [**Confidentiality,**](https://github.com/ShravanSinghRathore/CIA/wiki/Confidentiality:--Keeping-Secrets-Safe)
+> ### 1. [**Confidentiality**](https://github.com/ShravanSinghRathore/CIA/wiki/Confidentiality:--Keeping-Secrets-Safe)
 
-> ### 2. [Integrity,](https://github.com/ShravanSinghRathore/CIA/wiki/Integrity:-Ensuring-Data-Accuracy-and-Trustworthiness)
+> ### 2. [Integrity](https://github.com/ShravanSinghRathore/CIA/wiki/Integrity:-Ensuring-Data-Accuracy-and-Trustworthiness)
 
 > ### 3. [Availability](https://github.com/ShravanSinghRathore/CIA/wiki/Availability:-Reliable-Access-to-Information)
