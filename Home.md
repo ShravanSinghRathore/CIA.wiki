@@ -18,4 +18,4 @@
 
 > ### 3. [**Availability**](https://github.com/ShravanSinghRathore/CIA/wiki/Availability:-Reliable-Access-to-Information)
 
-> ### 4. [**A Riveting Story: The Satyam Scandal(2009)**](https://github.com/ShravanSinghRathore/CIA/wiki/Availability:-Reliable-Access-to-Information)
+> ###    [**A Riveting Story: The Satyam Scandal(2009)**](https://github.com/ShravanSinghRathore/CIA/wiki/Availability:-Reliable-Access-to-Information)
