@@ -2,18 +2,24 @@
 
 > Availability ensures that information and resources are accessible to authorized users whenever needed. This principle is crucial for maintaining business operations and services.
 
-![image](https://github.com/ShravanSinghRathore/CIA/assets/161594463/a2193374-3740-4ff7-8833-76db3c79bdb9)
+![image](https://github.com/ShravanSinghRathore/CIA/assets/161594463/30f5d3d7-d721-4bca-9be5-b7bdd8f720ee)
 
-## **Real-Life Example:** [Pegasus Spyware Scandal (2021)](https://www.iri.org/news/the-pegasus-spyware-scandal-highlights-the-threats-activists-and-journalists-face/)
 
-> In 2021, it was revealed that Pegasus spyware, developed by the Israeli company NSO Group, was used to target journalists, activists, and politicians in multiple countries, [including India](https://www.csmonitor.com/World/Asia-South-Central/2021/0726/Spyware-scandal-shakes-trust-in-India-s-democracy-again). The spyware could manipulate and access data on infected devices, undermining the integrity of the data stored on them.
+## **Real-Life Example:** [COVID-19 Pandemic Impact on IT Services (2020-2021)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8134531/)
 
-![image](https://github.com/ShravanSinghRathore/CIA/assets/161594463/42e83deb-2a44-45c6-a1da-e9ffd181188c)
+> The COVID-19 pandemic caused widespread disruption, including to IT services and infrastructure in India. Remote work increased the demand for reliable access to information and services, highlighting the importance of maintaining availability. Companies had to quickly adapt by enhancing their IT infrastructure to support remote access and ensure continuous service availability.
 
-## **How the CIA Handles Integrity:**
 
-> **Checksums and Hashing:** These methods ensure data integrity by creating unique identifiers for data, making it possible to detect alterations.
+![image](https://github.com/ShravanSinghRathore/CIA/assets/161594463/60c2be7b-dd11-4d59-b28c-acf6bbcbd56e)
 
-> **Audit Trails:** Detailed logging of data access and modifications helps track changes and identify unauthorized alterations.
 
-> **Redundancy:** Maintaining multiple copies of data ensures that if one copy is corrupted, others can be used to restore the original data.
+## **How the CIA Handles Availability:**
+
+> **Redundant Systems:** Utilizing multiple data centers and redundant systems ensures that operations can continue even if one system fails.
+
+> **Disaster Recovery Plans:** Comprehensive plans are in place to quickly restore operations in a disaster.
+
+> **Regular Maintenance:** Ongoing maintenance of hardware and software prevents unexpected downtime and ensures systems run smoothly.
+
+> **Robust Infrastructure:** Investing in scalable and robust infrastructure helps handle peak loads and unexpected spikes in demand.
+
